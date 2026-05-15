@@ -17,7 +17,7 @@ format:
 
 (with [K. Mazur](https://sites.google.com/site/mazurecon/home))
 
-\[[Link to working paper](https://drive.google.com/file/d/1AKQbuWAvM1hBsS6STqLIpKXYt7fiKtA-/view?usp=sharing)\] - in preparation for the Carnegie-Rochester-NYU Conference Series on Public Policy - preliminary, comments welcome)
+\[[Link to working paper](https://drive.google.com/file/d/1wRoYYWokOu_L5yXPVS9J2eP6yYmYrj0t/view?usp=drive_link)\] - in preparation for the Carnegie-Rochester-NYU Conference Series on Public Policy)
 
 (previously circulated as 'Mutual insurance and land security in rural Ghana')
 
