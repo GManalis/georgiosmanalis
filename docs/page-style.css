@@ -1,0 +1,28 @@
+/* Shared styling for the Research, Teaching and Policy work pages */
+h3 {
+    color: #A0522D;
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.2rem;
+}
+
+#quarto-content main p,
+#quarto-content main li,
+#quarto-content main details {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    margin-bottom: 0.3rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Justified paragraphs and abstracts */
+#quarto-content main p,
+#quarto-content main details {
+    text-align: justify;
+    hyphens: auto;
+}

@@ -9,3 +9,28 @@ h1, h2 {
 h3, h4 {
     color: #A0522D;
 }
+/* Collapsible abstracts */
+details summary {
+    cursor: pointer;
+    color: #A0522D;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* Links: dark grey, underlined */
+#quarto-content main a,
+.quarto-about-trestles a {
+    color: #333333;
+    text-decoration: underline;
+}
+
+#quarto-content main a:hover,
+.quarto-about-trestles a:hover {
+    color: #000000;
+}
+
+/* Justified text on the home page */
+.quarto-about-trestles p {
+    text-align: justify;
+    hyphens: auto;
+}

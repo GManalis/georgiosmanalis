@@ -1,38 +1,32 @@
 ---
 title: "Teaching"
+format:
+  html:
+    css: [styles.css, page-style.css]
 ---
 
--   **History of Economic Thought**
+## Athens University of Economics and Business
 
-    -   2025/26
-    -   Department of Economics - Athens University of Economics and Business
-    -   Compulsory course for 3rd year undergraduate students
-    -   Course organizer and instructor
+Department of Economics
+
+-   **Economic Growth**
+    -   Compulsory course for 4th year undergraduates - Course organizer and instructor
+
+-   **History of Economic Thought**
+    -   Compulsory course for 3rd year undergraduates - Course organizer and instructor
+
+## University of Edinburgh
+
+School of Economics
 
 -   **International Economics**
-
-    -   2022/23, 2023/24, 2024/25
-    -   School of Economics - University of Edinburgh
-    -   Honours course for 3rd and 4th year undergraduate students
-    -   Course organizer and instructor
+    -   Honours course for 3rd and 4th year undergraduates - Course organizer and instructor
 
 -   **International Trade**
-
-    -   2022/23, 2023/24, 2024/25
-    -   Scottish Graduate Programme in Economics - School of Economics - University of Edinburgh
-    -   Course for MSc and PhD students
-    -   Course organizer and instructor
+    -   Scottish Graduate Programme in Economics (MSc and PhD) - Course organizer and instructor
 
 -   **Advanced Topics in Macroeconomics**
-
-    -   2024/25
-    -   Scottish Graduate Programme in Economics - School of Economics - University of Edinburgh
-    -   Course for MSc and PhD students
-    -   Course organizer and instructor
+    -   Scottish Graduate Programme in Economics (MSc and PhD) - Course organizer and instructor
 
 -   **Topics in Microeconomics**
-
-    -   2022/23, 2023/24
-    -   School of Economics - University of Edinburgh
-    -   Honours course for 3rd and 4th year undergraduate students
-    -   Tutor
+    -   Honours course for 3rd and 4th year undergraduates - Tutor
