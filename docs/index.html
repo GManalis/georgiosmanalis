@@ -127,7 +127,7 @@ ul.task-list li input[type="checkbox"] {
 <p>I am an Assistant Professor in the <a href="https://www.dept.aueb.gr/en/econ">Department of Economics</a> at the Athens University of Economics and Business.</p>
 <p>My research interests are in macroeconomics and development.</p>
 <p>I received my PhD from the <a href="https://www.eui.eu/en/academic-units/department-of-economics">European University Institute</a> in Florence.</p>
-<p>You can find my CV <a href="cv/Manalis_CV.pdf">here</a></p>
+<p>You can find my CV <a href="cv/Manalis_CV.pdf" target="_blank">here</a></p>
 <p>You can contact me: gmanalis@aueb.gr</p>
 <pre><code></code></pre>
 
@@ -215,6 +215,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
