@@ -1,0 +1,4 @@
+# Keep only the PDF in git; ignore LaTeX source and build files
+*
+!.gitignore
+!Manalis_CV.pdf
